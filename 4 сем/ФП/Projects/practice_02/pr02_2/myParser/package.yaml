@@ -21,6 +21,9 @@ description:         Please see the README on GitHub at <https://github.com/gith
 
 dependencies:
 - base >= 4.7 && < 5
+- attoparsec
+- text
+- parsec
 
 ghc-options:
 - -Wall
@@ -36,9 +39,13 @@ ghc-options:
 library:
   source-dirs: src
   exposed-modules:
+  - Lib
   - MyTypes.MyTree
   - MyTypes.MyMaybe
   - MyTypes.MyEither
+  - MyParsers.Parser_Lec
+  - MyParsers.Parser_A
+  - MyParsers.Parser_P
 
 executables:
   myParser-exe:

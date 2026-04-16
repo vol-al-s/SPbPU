@@ -6,8 +6,7 @@ import qualified Data.List.NonEmpty as NE
 import qualified Data.Monoid as M
 import qualified Control.Applicative as A
 
-data MyMaybe a
-    = MyNothing
+data MyMaybe a = MyNothing
     | MyJust a
     deriving (Show, Eq, Read, Ord)
 
